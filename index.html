@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <title> Desenvolvedora </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="container"> 
+            <div class="logo"> Bendita Irjaneth</div>
+            <ul class="nav-links">
+                <li>
+                <a href="#sobre">Sobre</a>
+                </li>
+
+                <li>
+                <a href="#skills"> Skills</a>
+                </li>
+
+                <li>
+                <a href="#projetos"> Projetos</a>
+                </li>
+
+                <li>
+                <a href="#contatos">Contactos</a>
+                </li>
+            </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="sobre" class="dev container fade-in">
+                <div class="dev-texto">
+                    <h1> Bendita Irjaneth</h1>
+                    <p> Eu sou uma desenvolvedora full-stack apaixonada, especializada em criar aplicações 
+                        webs bonitas e funcionais.
+                    </p>
+                    <a class="botao-de-contacto" href="#contato">Entre em contacto</a>
+                </div>
+                <div class="dev-imagem">
+                          <img src="/perfil.png" class="imagem-perfil">
+                    </div>
+
+            </section>
+
+            <section id="skills" class="container fade-in">
+                <h2> Skills</h2>
+                <div class="skills-grid"> 
+                    <div class="skills-item"> 
+                        <div class="skill-icon">&#128187;</div>
+                        <h3> Frontend</h3>
+                        <p> HTML, CSS, Javascript,SASS</p>
+                    </div>
+
+                      <div class="skills-item"> 
+                        <div class="skill-icon">&#128295;</div>
+                        <h3> Backend</h3>
+                        <p> Laravel, PHP</p>
+                    </div>
+
+                      <div class="skills-item"> 
+                        <div class="skill-icon">&#128202;</div>
+                        <h3>Banco de dados </h3>
+                        <p> MYSQL</p>
+                    </div>
+
+                      <div class="skills-item"> 
+                        <div class="skill-icon">&#128736;</div>
+                        <h3> Ferramentas</h3>
+                        <p> Git,thunder client,</p>
+                    </div>
+
+                      
+
+                </div>
+
+            </section>
+
+            <section id="projetos" class="container fade-in">
+                <h2>Projetos</h2>
+                <div class="projetos-grid">
+                    <div class="projeto-card"> 
+                        <h3 class="titulo-projeto"> Sistema Intermediário de transportes de encomendas </h3>
+                        <p> O sistema foi desenvolvido para permitir geolocalizar
+                            agências de transportes de encomendas e intermediar o processo de transporte
+                             de encomendas a nivel nacional. </p>
+                        <div class="projeto-tags">
+                            <span>Laravel</span>
+                            <span>MYSQL</span>
+                            <span>Javascript</span>
+                        </div>
+                    </div>
+
+                     <div class="projeto-card"> 
+                        <h3 class="titulo-projeto">MarketPlace </h3>
+                        <p> API para plataforma de comercio Eletronico com niveis de acessos
+                            diferentes para os usuarios,avaliacao de produtos e servico
+                        </p>
+                        <div class="projeto-tags">
+                            <span>Laravel </span>
+                            <span>MSQL</span>
+                            <span>PHP</span>
+                        </div>
+                    </div>
+
+                     
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section id="contatos" class="contato fade-in">
+            <h2 class="titulo-contato"> Entre Em Contacto</h2> 
+            <form class="contato-form">
+                <div class="grupo-formulario">
+                    <label for="nome"> Nome</label>
+                    <input id="nome" name="nome" required>
+                </div>
+
+                 <div class="grupo-formulario">
+                    <label for="email"> Email</label>
+                    <input id="email" name="email" required>
+                </div>
+
+                 <div class="grupo-formulario">
+                    <label for="mensagem"> Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" required></textarea>
+                </div>
+                 <button type="submit"> Mandar mensagem</button>
+
+            </form>   
+            </section>
+            <footer>
+                <ul class="icones-footer">
+                    <li>&#128187;</li>
+                    <li>&#128101;</li>
+                    <li>&#128038;</li>
+                </ul>
+                <p>&copy; 2026 Bendita Irjaneth. Todos os direitos reservados</p>
+            </footer>
+        </main>
+    </body>
+</html>
